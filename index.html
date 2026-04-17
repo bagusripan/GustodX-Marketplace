@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LAYANAN DIGITAL – GUSTODX </title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;600;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="grid-bg">
+
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- PARTICLES -->
+<div id="particles"></div>
+
+<!-- HEADER -->
+<header class="header-bar">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <div class="w-20 h-20 flex items-center justify-center rounded-full overflow-hidden" style="background:rgba(0,245,255,0.15); box-shadow:0 0 20px rgba(0,245,255,0.5);">
+        <img src="logo gustod.jpeg" alt="GUSTODX Logo" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+      </div>
+      <span class="glitch text-2xl font-bold tracking-widest" data-text="NEXUS">GUSTODX</span>
+      <span class="text-gray-500 font-light text-sm tracking-widest">MARKETPLACE</span>
+    </div>
+    <nav class="hidden md:flex items-center gap-6 text-xs tracking-widest font-semibold">
+      <a href="#produk" class="text-gray-400 hover:text-cyan-400 transition-colors">PRODUK</a>
+      <a href="#fitur" class="text-gray-400 hover:text-cyan-400 transition-colors">FITUR</a>
+      <a href="#kontak" class="text-gray-400 hover:text-cyan-400 transition-colors">KONTAK</a>
+    </nav>
+    <a href="https://wa.me/6281234567890?text=Halo+kak+saya+mau+tanya+produk+kalian" target="_blank"
+       class="flex items-center gap-2 border border-green-400 px-3 py-1.5 text-green-400 text-xs font-semibold tracking-widest hover:bg-green-400 hover:text-black transition-all rounded-sm">
+      <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      CHAT
+    </a>
+  </div>
+</header>
+
+<!-- TICKER -->
+<div class="ticker-wrap border-b border-cyan-900/30 py-2 bg-black/20">
+  <div class="ticker text-xs" style="font-family:'Share Tech Mono',monospace; color: rgba(0,245,255,0.5); letter-spacing:0.1em;">
+    <span>◈ PANEL PTERODACTYL</span><span>◈ SEWA BOT JAGA GRUB</span><span>◈ JADIBOT JPM</span><span>◈ JASA BUG</span><span>◈ MURBUG</span><span>◈ TRUSTED SELLER</span><span>◈ FAST RESPONSE</span><span>◈ 24/7 SUPPORT</span>
+    <span>◈ PANEL PTERODACTYL</span><span>◈ SEWA BOT JAGA GRUB</span><span>◈ JADIBOT JPM</span><span>◈ JASA BUG</span><span>◈ MURBUG</span><span>◈ TRUSTED SELLER</span><span>◈ FAST RESPONSE</span><span>◈ 24/7 SUPPORT</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="relative max-w-6xl mx-auto px-4 pt-16 pb-12 text-center overflow-hidden">
+  <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+    <div class="w-96 h-96 rounded-full" style="background:radial-gradient(circle, rgba(0,245,255,0.05) 0%, transparent 70%);"></div>
+  </div>
+  <div class="fade-in">
+    <p class="sec-title mb-4">// DIGITAL SERVICES PROVIDER</p>
+    <h1 class="hero-title text-4xl md:text-6xl lg:text-7xl font-black mb-4 leading-tight">
+      <span class="glitch text-4xl md:text-6xl lg:text-7xl" data-text="GUSTODX MARKETPLACE">GUSTODX MARKETPLACE</span>
+    </h1>
+    <p class="text-gray-400 text-base md:text-lg max-w-xl mx-auto mb-8 font-light" style="font-family:'Rajdhani',sans-serif; letter-spacing:0.05em;">
+      Solusi digital terpercaya — Panel, Bot WA, Jadibot, Script Bot Wa & Tele & lebih banyak lagi. Murah, cepat, profesional.
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a href="#produk" class="btn-buy" style="width:auto; padding:12px 28px;">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        <span>LIHAT PRODUK</span>
+      </a>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+tanya+produk" target="_blank"
+         class="flex items-center gap-2 border border-green-500 px-7 py-3 text-green-400 text-xs font-semibold tracking-widest hover:bg-green-500/10 transition-all rounded-sm"
+         style="font-family:'Orbitron',monospace;">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        CHAT WA
+      </a>
+    </div>
+  </div>
+  <div class="neon-line my-12 fade-in"></div>
+
+  <!-- STATS -->
+  <div class="grid grid-cols-3 gap-4 max-w-lg mx-auto fade-in">
+    <div class="text-center">
+      <div class="stat-num" id="cnt1">0</div>
+      <div class="text-gray-500 text-xs tracking-widest mt-1">BUYER</div>
+    </div>
+    <div class="text-center border-x border-cyan-900/40">
+      <div class="stat-num" id="cnt2">0</div>
+      <div class="text-gray-500 text-xs tracking-widest mt-1">PRODUK</div>
+    </div>
+    <div class="text-center">
+      <div class="stat-num" id="cnt3">0</div>
+      <div class="text-gray-500 text-xs tracking-widest mt-1">RATING</div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="produk" class="max-w-6xl mx-auto px-4 py-12">
+  <div class="cyber-divider mb-2">
+    <span class="sec-title">PRODUK KAMI</span>
+  </div>
+  <h2 class="text-2xl md:text-3xl font-bold text-white mb-2" style="font-family:'Orbitron',monospace; letter-spacing:0.05em;">
+    PILIH <span style="color:var(--neon-cyan)">LAYANAN</span>
+  </h2>
+  <p class="text-gray-500 text-sm mb-10">Klik tombol beli → langsung terhubung ke WhatsApp kami</p>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+    <!-- CARD 1: PANEL PTERODACTYL -->
+    <div class="prod-card p-5 fade-in corner-tl relative">
+      <div class="card-glow"></div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="icon-wrap" style="background:rgba(0,245,255,0.08); border:1px solid rgba(0,245,255,0.2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.5">
+            <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+            <path d="M7 8l3 3-3 3M13 14h4"/>
+          </svg>
+        </div>
+        <span class="badge badge-hot">🔥 HOT</span>
+      </div>
+      <h3 class="text-white font-bold text-base mb-1" style="font-family:'Orbitron',monospace; font-size:0.85rem; letter-spacing:0.05em;">PANEL PTERODACTYL</h3>
+      <p class="text-gray-500 text-xs mb-3 leading-relaxed">Panel hosting game & VPS profesional. Setup cepat, support penuh. Siap pakai langsung.</p>
+      <ul class="text-xs text-gray-400 space-y-1 mb-4">
+        <li class="feat-item">Setup & install include</li>
+        <li class="feat-item">Full akses admin panel</li>
+        <li class="feat-item">Garansi aktif & support</li>
+        <li class="feat-item">Open Reseller Panel</li>
+      </ul>
+      <div class="price-tag text-lg font-bold mb-4">Hubungi Kami</div>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+beli+Panel+Pterodactyl" target="_blank">
+        <button class="btn-buy">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>BELI SEKARANG</span>
+        </button>
+      </a>
+    </div>
+
+    <!-- CARD 2: BOT WA -->
+    <div class="prod-card p-5 fade-in relative" style="transition-delay:0.1s;">
+      <div class="card-glow"></div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="icon-wrap" style="background:rgba(57,255,20,0.07); border:1px solid rgba(57,255,20,0.2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#39ff14" stroke-width="1.5">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            <circle cx="9" cy="10" r="1" fill="#39ff14"/><circle cx="12" cy="10" r="1" fill="#39ff14"/><circle cx="15" cy="10" r="1" fill="#39ff14"/>
+          </svg>
+        </div>
+        <span class="badge badge-new">✦ NEW</span>
+      </div>
+      <h3 class="text-white font-bold text-base mb-1" style="font-family:'Orbitron',monospace; font-size:0.85rem; letter-spacing:0.05em; color:#39ff14;">SEWA BOT WA</h3>
+      <p class="text-gray-500 text-xs mb-3 leading-relaxed">Bot WhatsApp otomatis untuk bisnis & komunitas. Auto reply, Fast Respon, menu interaktif.</p>
+      <ul class="text-xs text-gray-400 space-y-1 mb-4">
+        <li class="feat-item">Auto reply 24/7</li>
+        <li class="feat-item">Fast Respons</li>
+        <li class="feat-item">Full Garansi</li>
+        <li class="feat-item">Jaga Grub Dari Hama Sharelink</li>
+      </ul>
+      <div class="price-tag text-lg font-bold mb-4" style="color:#39ff14; text-shadow:0 0 8px rgba(57,255,20,0.5);">Mulai Sewa</div>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+sewa+Bot+WA" target="_blank">
+        <button class="btn-buy" style="border-color:#39ff14; color:#39ff14;">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>SEWA SEKARANG</span>
+        </button>
+      </a>
+    </div>
+
+    <!-- CARD 3: JADIBOT JPM -->
+    <div class="prod-card p-5 fade-in relative" style="transition-delay:0.2s;">
+      <div class="card-glow"></div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="icon-wrap" style="background:rgba(255,230,0,0.07); border:1px solid rgba(255,230,0,0.2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffe600" stroke-width="1.5">
+            <circle cx="12" cy="12" r="3"/><path d="M12 1v3M12 20v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/>
+          </svg>
+        </div>
+        <span class="badge badge-popular">⚡ POPULAR</span>
+      </div>
+      <h3 class="text-white font-bold text-base mb-1" style="font-family:'Orbitron',monospace; font-size:0.85rem; letter-spacing:0.05em; color:#ffe600;">JADIBOT JPM</h3>
+      <p class="text-gray-500 text-xs mb-3 leading-relaxed">Layanan Jadibot dengan fitur JPM eksklusif. Performa tinggi, stabil & anti error.</p>
+      <ul class="text-xs text-gray-400 space-y-1 mb-4">
+        <li class="feat-item">Jadibot premium aktif</li>
+        <li class="feat-item">Fitur JPM lengkap</li>
+        <li class="feat-item">Fitur Jpmswgc</li>
+        <li class="feat-item">Anti Kenon & Free Panel</li>
+        <li class="feat-item">Update otomatis</li>
+      </ul>
+      <div class="price-tag text-lg font-bold mb-4" style="color:#ffe600; text-shadow:0 0 8px rgba(255,230,0,0.5);">Terjangkau</div>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+beli+Jadibot+JPM" target="_blank">
+        <button class="btn-buy" style="border-color:#ffe600; color:#ffe600;">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>BELI SEKARANG</span>
+        </button>
+      </a>
+    </div>
+
+    <!-- CARD 4: JASA BUG -->
+    <div class="prod-card p-5 fade-in relative" style="transition-delay:0.1s;">
+      <div class="card-glow"></div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="icon-wrap" style="background:rgba(255,0,110,0.07); border:1px solid rgba(255,0,110,0.2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ff006e" stroke-width="1.5">
+            <path d="M8 2l1.5 1.5M15.5 3.5L17 2M12 2v2M5 5.5A2 2 0 007 8h10a2 2 0 002-2.5"/>
+            <path d="M19 8v3a7 7 0 01-14 0V8M5 11H2M22 11h-3M7 18.5l-3 1.5M17 18.5l3 1.5"/>
+          </svg>
+        </div>
+        <span class="badge badge-hot">🔥 HOT</span>
+      </div>
+      <h3 class="text-white font-bold text-base mb-1" style="font-family:'Orbitron',monospace; font-size:0.85rem; letter-spacing:0.05em; color:#ff006e;">JASA BUG</h3>
+      <p class="text-gray-500 text-xs mb-3 leading-relaxed">Layanan bug profesional & terpercaya. Hasil terjamin, proses cepat, harga kompetitif.</p>
+      <ul class="text-xs text-gray-400 space-y-1 mb-4">
+        <li class="feat-item">Bug premium quality</li>
+        <li class="feat-item">Proses cepat & aman</li>
+        <li class="feat-item">Dijamin C1</li>
+      </ul>
+      <div class="price-tag text-lg font-bold mb-4" style="color:#ff006e; text-shadow:0 0 8px rgba(255,0,110,0.5);">Nego Langsung</div>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+pesan+Jasa+Bug" target="_blank">
+        <button class="btn-buy" style="border-color:#ff006e; color:#ff006e;">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>ORDER SEKARANG</span>
+        </button>
+      </a>
+    </div>
+
+    <!-- CARD 5: MURBUG -->
+    <div class="prod-card p-5 fade-in relative" style="transition-delay:0.2s;">
+      <div class="card-glow"></div>
+      <!-- FEATURED HIGHLIGHT -->
+      <div class="absolute top-0 left-0 right-0 h-0.5" style="background:linear-gradient(90deg, var(--neon-cyan), var(--neon-green));"></div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="icon-wrap" style="background:rgba(0,245,255,0.1); border:1px solid rgba(0,245,255,0.3);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#00f5ff" stroke-width="1.5">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+        <div class="flex flex-col items-end gap-1">
+          <span class="badge badge-new">★ BEST VALUE</span>
+        </div>
+      </div>
+      <h3 class="text-white font-bold text-base mb-1" style="font-family:'Orbitron',monospace; font-size:0.85rem; letter-spacing:0.05em;">MURBUG</h3>
+      <p class="text-gray-500 text-xs mb-3 leading-relaxed">Bug murah berkualitas tinggi. Pilihan terbaik untuk yang butuh harga terjangkau tapi hasil premium.</p>
+      <ul class="text-xs text-gray-400 space-y-1 mb-4">
+        <li class="feat-item">Harga paling miring</li>
+        <li class="feat-item">Kualitas terjamin</li>
+        <li class="feat-item">Bebas Spam Bug</li>
+      </ul>
+      <div class="price-tag text-lg font-bold mb-4">SUPER MURAH</div>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+join+Murbug" target="_blank">
+        <button class="btn-buy">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>BELI SEKARANG</span>
+        </button>
+      </a>
+    </div>
+
+    <!-- CARD 6: CUSTOM ORDER -->
+    <div class="prod-card p-5 fade-in relative" style="transition-delay:0.3s; background: linear-gradient(135deg, #0b1220, #0d1628);">
+      <div class="card-glow"></div>
+      <div class="flex items-start justify-between mb-4">
+        <div class="icon-wrap" style="background:rgba(255,230,0,0.07); border:1px solid rgba(255,230,0,0.2);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#ffe600" stroke-width="1.5">
+            <path d="M12 20h9M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+        </div>
+        <span class="badge" style="background:rgba(255,230,0,0.1);color:#ffe600;border:1px solid rgba(255,230,0,0.3);">✦ CUSTOM</span>
+      </div>
+      <h3 class="text-white font-bold text-base mb-1" style="font-family:'Orbitron',monospace; font-size:0.85rem; letter-spacing:0.05em; color:#ffe600;">CUSTOM ORDER</h3>
+      <p class="text-gray-500 text-xs mb-3 leading-relaxed">Punya kebutuhan spesifik? Kami siap handle custom request apapun sesuai kebutuhan kamu.</p>
+      <ul class="text-xs text-gray-400 space-y-1 mb-4">
+        <li class="feat-item">Diskusi kebutuhan dulu</li>
+        <li class="feat-item">Harga sesuai project</li>
+        <li class="feat-item">Hasil sesuai request</li>
+      </ul>
+      <div class="price-tag text-lg font-bold mb-4" style="color:#ffe600; text-shadow:0 0 8px rgba(255,230,0,0.5);">Hubungi Kami</div>
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+custom+order" target="_blank">
+        <button class="btn-buy" style="border-color:#ffe600; color:#ffe600;">
+          <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>DISKUSI DULU</span>
+        </button>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="fitur" class="max-w-6xl mx-auto px-4 py-12">
+  <div class="cyber-divider mb-2">
+    <span class="sec-title">MENGAPA KAMI MAMILIH LAYANAN KAMI</span>
+  </div>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+    <div class="space-y-4 fade-in">
+      <div class="flex items-start gap-4 p-4 rounded-sm" style="background:rgba(0,245,255,0.03); border:1px solid rgba(0,245,255,0.08);">
+        <div class="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-sm" style="background:rgba(0,245,255,0.1); border:1px solid rgba(0,245,255,0.2);">
+          <svg class="w-5 h-5" fill="none" stroke="#00f5ff" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-1" style="font-family:'Orbitron',monospace; font-size:0.75rem;">PROSES CEPAT</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Order diproses dalam hitungan menit. Fast response, tidak perlu menunggu lama.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4 p-4 rounded-sm" style="background:rgba(57,255,20,0.03); border:1px solid rgba(57,255,20,0.08);">
+        <div class="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-sm" style="background:rgba(57,255,20,0.1); border:1px solid rgba(57,255,20,0.2);">
+          <svg class="w-5 h-5" fill="none" stroke="#39ff14" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-1" style="font-family:'Orbitron',monospace; font-size:0.75rem; color:#39ff14;">TERPERCAYA</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Sudah dipercaya ratusan buyer. Reputasi bersih, tidak pernah scam.</p>
+        </div>
+      </div>
+    </div>
+    <div class="space-y-4 fade-in" style="transition-delay:0.15s;">
+      <div class="flex items-start gap-4 p-4 rounded-sm" style="background:rgba(255,230,0,0.03); border:1px solid rgba(255,230,0,0.08);">
+        <div class="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-sm" style="background:rgba(255,230,0,0.1); border:1px solid rgba(255,230,0,0.2);">
+          <svg class="w-5 h-5" fill="none" stroke="#ffe600" stroke-width="2" viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-1" style="font-family:'Orbitron',monospace; font-size:0.75rem; color:#ffe600;">HARGA BERSAHABAT</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Harga kompetitif tanpa mengurangi kualitas. Nego santai, tidak kaku.</p>
+        </div>
+      </div>
+      <div class="flex items-start gap-4 p-4 rounded-sm" style="background:rgba(255,0,110,0.03); border:1px solid rgba(255,0,110,0.08);">
+        <div class="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-sm" style="background:rgba(255,0,110,0.1); border:1px solid rgba(255,0,110,0.2);">
+          <svg class="w-5 h-5" fill="none" stroke="#ff006e" stroke-width="2" viewBox="0 0 24 24"><path d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-1" style="font-family:'Orbitron',monospace; font-size:0.75rem; color:#ff006e;">SUPPORT 24/7</h4>
+          <p class="text-gray-500 text-xs leading-relaxed">Ada masalah kapanpun? Kami siap bantu. Support aktif setiap saat.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section id="kontak" class="max-w-6xl mx-auto px-4 py-12">
+  <div class="fade-in text-center p-8 rounded-sm relative overflow-hidden" style="background:linear-gradient(135deg, #0b1220, #0d1628); border:1px solid rgba(0,245,255,0.15);">
+    <div class="absolute inset-0 pointer-events-none" style="background:radial-gradient(ellipse at 50% 0%, rgba(0,245,255,0.07) 0%, transparent 60%);"></div>
+    <p class="sec-title mb-3">// READY TO ORDER?</p>
+    <h2 class="text-2xl md:text-3xl font-black text-white mb-3" style="font-family:'Orbitron',monospace;">
+      CHAT LANGSUNG <span style="color:var(--neon-cyan)">SEKARANG</span>
+    </h2>
+    <p class="text-gray-500 text-sm mb-6 max-w-md mx-auto">Klik tombol di bawah dan langsung terhubung dengan kami via WhatsApp. Fast response dijamin!</p>
+    <div class="flex flex-wrap items-center justify-center gap-4">
+      <a href="https://wa.me/6281959818320?text=Halo+kak+saya+mau+order+produk" target="_blank">
+        <button class="wa-btn">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          CHAT WHATSAPP
+        </button>
+      </a>
+      <a href="https://chat.whatsapp.com/H4nVoDs0ePj16WhKXW3IK4" target="_blank">
+        <button class="wa-btn" style="background: linear-gradient(135deg, #075E54, #1F9B8F);">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          BERGABUNG GRUP
+        </button>
+      </a>
+      <a href="https://www.whatsapp.com/channel/0029VbCi8Ch1HspyNQd4PB2A" target="_blank">
+        <button class="wa-btn" style="background: linear-gradient(135deg, #1F9B8F, #25D366);">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          IKUTI SALURAN
+        </button>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-cyan-900/20 py-6">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="flex flex-wrap items-center justify-center gap-6 mb-6">
+      <a href="https://chat.whatsapp.com/H4nVoDs0ePj16WhKXW3IK4" target="_blank" class="text-xs text-gray-400 hover:text-green-400 transition-colors">
+        👥 GRUP WA
+      </a>
+      <span class="text-gray-600">•</span>
+      <a href="https://www.whatsapp.com/channel/0029VbCi8Ch1HspyNQd4PB2A" target="_blank" class="text-xs text-gray-400 hover:text-green-400 transition-colors">
+        📢 SALURAN WA
+      </a>
+      <span class="text-gray-600">•</span>
+      <a href="https://wa.me/6281959818320" target="_blank" class="text-xs text-gray-400 hover:text-green-400 transition-colors">
+        💬 CHAT LANGSUNG
+      </a>
+    </div>
+    <p class="text-gray-600 text-xs text-center" style="font-family:'Share Tech Mono',monospace; letter-spacing:0.1em;">
+      © 2023-2026 GUSTODX — MARKETPLACE
+    </p>
+    <p class="text-gray-700 text-xs mt-1 text-center" style="font-family:'Share Tech Mono',monospace;">
+      PANEL · BOT WA · JADIBOT · BUG SERVICE
+    </p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
